@@ -1,0 +1,8 @@
+{
+  "clips": {
+    "adl-07": {"start": 102, "end": 140, "side": "left"},
+    "adl-08": {"start": 113, "end": 151, "side": "left"}
+  },
+  "window_fraction": [0.4, 0.7],
+  "margin_px": 12
+}
